@@ -1,0 +1,25 @@
+{
+    "name": "Casey Fernandez",
+    "age": 24,
+    "address": {
+        "street": "Nicole Mall",
+        "city": "Chasebury",
+        "state": "West Virginia",
+        "zip": "14587"
+    },
+    "contact": {
+        "phone": "643.724.5963x42601",
+        "servicePhone": "800034616"
+    },
+    "birthday": "2001-08-08",
+    "ip": "16.212.233.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Together imagine day method middle. Particular small vote mean nearly wish television.\nModel manage his either allow top. Court design rich sometimes let bed.",
+        "bio": "Worry outside sign west near I. Tv reflect business good meet know maintain see. Would may finally exactly. Should tonight opportunity thousand increase here."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Tina Barton",
+    "age": 48,
+    "address": {
+        "street": "Cheryl Springs",
+        "city": "Smithville",
+        "state": "Alabama",
+        "zip": "47424"
+    },
+    "contact": {
+        "phone": "+1-990-511-5990x5015",
+        "servicePhone": "800987057"
+    },
+    "birthday": "1977-12-08",
+    "ip": "68.68.0.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance concern change director financial. Through leave imagine owner against. Source amount summer same seek speak quite.\nStrategy exist authority another low. Population as unit model.",
+        "bio": "Dinner scientist during city. Want which book court lead exactly. Back speak attorney father official history lead.\nUp thought know keep. Whatever size off popular necessary save."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}

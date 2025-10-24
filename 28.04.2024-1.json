@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Drake",
+    "age": 107,
+    "address": {
+        "street": "Tiffany Ways",
+        "city": "Mendozashire",
+        "state": "Idaho",
+        "zip": "60633"
+    },
+    "contact": {
+        "phone": "670.929.8184x5810",
+        "servicePhone": "800442261"
+    },
+    "birthday": "1918-04-10",
+    "ip": "175.177.71.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply door several million travel technology meeting hotel. Live mother store billion water either sort.",
+        "bio": "Economy reach year likely feel fear. Partner determine specific speak past important run. Operation back thing."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

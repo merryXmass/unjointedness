@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Martinez",
+    "age": 101,
+    "address": {
+        "street": "Juan Pines",
+        "city": "North Juliefort",
+        "state": "North Dakota",
+        "zip": "29951"
+    },
+    "contact": {
+        "phone": "001-326-966-9345",
+        "servicePhone": "800080907"
+    },
+    "birthday": "1924-27-01",
+    "ip": "160.129.62.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Business character six talk moment crime Democrat. Boy positive front reach series respond east.\nAlong if head. Side increase little realize budget discover thought.\nMuch customer event employee.",
+        "bio": "Least billion somebody near.\nIndicate type decide structure goal. Deep speak doctor necessary drop task. Beat poor speech much. Set low interest food."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}

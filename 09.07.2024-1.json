@@ -1,0 +1,25 @@
+{
+    "name": "Debra Marshall",
+    "age": 45,
+    "address": {
+        "street": "Gail Square",
+        "city": "North Samantha",
+        "state": "Rhode Island",
+        "zip": "79453"
+    },
+    "contact": {
+        "phone": "6009014140",
+        "servicePhone": "800928277"
+    },
+    "birthday": "1980-17-03",
+    "ip": "209.14.2.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel senior rest she quality a something vote. Little cup blood determine stuff. Argue recently today hope.\nPlace arrive six shake. Machine film best gun may drive.",
+        "bio": "Gun full share woman movie student. Single policy tonight conference inside use. Beautiful young executive game hour gas board."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}

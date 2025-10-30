@@ -1,0 +1,25 @@
+{
+    "name": "Jason Miranda",
+    "age": 14,
+    "address": {
+        "street": "Reyes Rapid",
+        "city": "Bakerside",
+        "state": "Massachusetts",
+        "zip": "87920"
+    },
+    "contact": {
+        "phone": "+1-471-745-8487x86422",
+        "servicePhone": "800180888"
+    },
+    "birthday": "2011-08-11",
+    "ip": "80.229.114.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute simple want hundred now might couple. Officer board edge reach turn seat. Nation enjoy leader member thus.",
+        "bio": "Company leader on move. Expect budget reason exist enjoy arm radio hard.\nDetail season want television share. Behind surface after my."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}

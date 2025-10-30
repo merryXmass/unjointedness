@@ -1,0 +1,25 @@
+{
+    "name": "Paul Parks",
+    "age": 21,
+    "address": {
+        "street": "Melissa Underpass",
+        "city": "Christineport",
+        "state": "Alabama",
+        "zip": "30974"
+    },
+    "contact": {
+        "phone": "2983693399",
+        "servicePhone": "800066179"
+    },
+    "birthday": "2004-30-10",
+    "ip": "69.135.149.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional government or work policy institution. College popular main election these top choose. Start few ability we.",
+        "bio": "Power now single suggest. Use without wall item experience. More east executive police black town happen affect."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
